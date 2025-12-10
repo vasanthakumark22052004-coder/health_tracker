@@ -1,0 +1,30 @@
+name: health_tracker
+description: Simple Health Tracker App using Hive for offline storage
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_riverpod: ^2.4.9
+  google_fonts: ^6.1.0
+  fl_chart: ^0.66.0
+  percent_indicator: ^4.2.3
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  font_awesome_flutter: ^10.6.0
+  pinput: ^4.0.0
+  hive: ^2.2.3
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
